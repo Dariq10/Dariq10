@@ -30,7 +30,7 @@ HTML5 · CSS3 · JavaScript · TypeScript · React · Vite · Tailwind CSS · sh
 - [fusion-build-lab](https://github.com/Dariq10/fusion-build-lab) — React and TypeScript application built with Vite, Tailwind CSS, shadcn/ui, and Supabase.
 - [bookshop-web](https://github.com/Dariq10/bookshop-web) — TypeScript/Vite web project with a Supabase-backed application structure.
 - [My-static-website](https://github.com/Dariq10/My-static-website) — Static HTML website with a lightweight GitHub Actions workflow.
-- [AiWebsite](https://github.com/Dariq10/AiWebsite) — JavaScript website organized around HTML, CSS, and a dedicated main script.
+- [flower](https://github.com/Dariq10/flower) — HTML and CSS visual website with a focused single-page layout and image assets.
 
 ## Currently Learning
 
